@@ -1,18 +1,19 @@
 # Abdullatif Ziaye
 
-Computer Science student with an interest in cybersecurity, Linux, networking, and secure software development. I use this profile to share practical projects and document what I learn.
+I'm a computer science master's student at the University of Vienna. I build small tools and web applications to explore how software behaves, from the headers a server returns to the way a stock movement is recorded in a database.
 
-## Selected work
+## Selected projects
 
-- **[ScopeGuard](https://github.com/ziaye111/scopeguard)** — a Python command-line tool for basic HTTP security-header and TLS observations, with automated unit tests.
-- **[Farm Management](https://github.com/ziaye111/farm-management)** — a Django application for exploring farm operations and relational data modelling.
-- **[Computer Science & Cybersecurity](https://github.com/ziaye111/cybersecurity-Computer-science-)** — my learning portfolio, including systems fundamentals and controlled security labs.
+| Project | What you can explore |
+| --- | --- |
+| [ScopeGuard](https://github.com/ziaye111/scopeguard) | A Python CLI for checking HTTP security headers and TLS connectivity on authorized sites. It produces JSON output and includes unit tests. |
+| [Farm Management](https://github.com/ziaye111/farm-management) | A Django application that tracks livestock, stock movements, purchases and sales. A dashboard brings the financial records together. |
+| [SSS Motorsports](https://github.com/ziaye111/cybersecurity-Computer-science-/tree/main/projects/sss-motorsports) | A website for an auto repair workshop in Keysborough, Australia. Visitors can browse workshop photos, search selected customer reviews and get directions. [Open the preview](https://rainbow-vacherin-ffd4d0.netlify.app/). |
 
-- **[Cybersecurity Labs](https://github.com/ziaye111/cybersecurity-labs)** — write-ups and artifacts from controlled security challenges, with documented reproducibility limits.
-- **[CS Fundamentals](https://github.com/ziaye111/cs-fundamentals)** — notes on Linux, networking, cryptography, web security, containers, and scripting.
+## What I'm studying
 
-## Current focus
+I work mainly in Python and Java. My interests include Linux, networking, cryptography and secure software design.
 
-Python and Java programming, web application development, automated testing, and understanding how to build safer software.
-
-These are learning projects; their documentation describes their scope and limitations. Security tools and lab exercises are intended for systems I own or have explicit permission to assess.
+- [Computer science fundamentals](https://github.com/ziaye111/cs-fundamentals) collects my notes and exercises on these subjects.
+- [Cybersecurity labs](https://github.com/ziaye111/cybersecurity-labs) contains write-ups from controlled exercises, including notes on what can be reproduced.
+- [Coursework and project portfolio](https://github.com/ziaye111/cybersecurity-Computer-science-) brings together my software engineering coursework and personal projects.
