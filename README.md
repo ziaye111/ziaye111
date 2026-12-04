@@ -4,6 +4,8 @@ I'm a computer science master's student at the University of Vienna. I build sma
 
 ## Selected projects
 
+[Browse my projects by topic](https://github.com/ziaye111/projects) for development, security, networking and learning.
+
 | Project | What you can explore |
 | --- | --- |
 | [ScopeGuard](https://github.com/ziaye111/scopeguard) | A Python CLI for checking HTTP security headers and TLS connectivity on authorized sites. It produces JSON output and includes unit tests. |
